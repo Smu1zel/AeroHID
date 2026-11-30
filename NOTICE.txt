@@ -1,0 +1,7 @@
+The Cypress touchpad code was partially adapted from CoolStar's crostouchpad4 
+project. These parts remain under the Apache License, Version 2.0.
+
+https://github.com/coolstar/crostouchpad4
+
+Changes: Registers and variables, along with some handling code, were lifted from the project.
+The Spb stack was not used, due to incompatibility with NT 6.1 and older.

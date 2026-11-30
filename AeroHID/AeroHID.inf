@@ -1,0 +1,194 @@
+;
+; AeroHID.inf
+;
+; AeroHID Serial IO Touchpad and Input Driver for Windows 7
+;
+
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = HIDClass
+ClassGuid   = {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+Provider    = %ProviderName%
+DriverVer   = 10/12/2026,1.0.0
+CatalogFile = AeroHID.cat
+PnpLockdown = 1
+
+[DestinationDirs]
+DefaultDestDir = 12
+CoInstaller_CopyFiles = 11
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+AeroHID.sys = 1,,
+WdfCoInstaller01009.dll = 1,,
+
+[Manufacturer]
+%ManufacturerName%=Standard,NT$ARCH$
+
+[Standard.NT$ARCH$]
+%AeroHID.CypressDesc% = AeroHID_Device, ACPI\CYAP0000
+%AeroHID.CypressDesc% = AeroHID_Device, ACPI\CYAP0001
+%AeroHID.CypressDesc% = AeroHID_Device, ACPI\CYAP0002
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\PNP0C50
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\DELL09C0
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0600
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0601
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0602
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0603
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0604
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0605
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0606
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0607
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0608
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0609
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN060B
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN060C
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN060F
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0610
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0611
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0612
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0615
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0616
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0617
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0618
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0619
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN061A
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN061B
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN061C
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN061D
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN061E
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN061F
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0620
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0621
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0622
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0623
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0624
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0625
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0626
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0627
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0628
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0629
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN062A
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN062B
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN062C
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN062D
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0631
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0632
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0642
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN06FA
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0000
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0100
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0501
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0511
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN062E
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN062F
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0633
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0634
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0635
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0636
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0637
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN1000
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN1010
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0710
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0711
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0712
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0713
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0714
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0715
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0716
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0718
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0719
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN071A
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0722
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0723
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0724
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN0725
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN1200
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN1201
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN1300
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\ELAN1301
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA0000
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA1202
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA2393
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA2B2C
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA2B31
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA2B33
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA2B34
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA2B57
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA2B5A
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA2B61
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA2BA6
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA3083
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA3105
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA328B
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA328E
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32B5
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32B6
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32C3
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32C4
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32D7
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32D9
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32DD
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32E0
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32F0
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32F1
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32FD
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA32FE
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA3602
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA7500
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA7501
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA7DAB
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA7DB5
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA8004
+%AeroHID.GenericDesc% = AeroHID_Device, ACPI\SYNA8018
+
+[AeroHID_Device.NT]
+CopyFiles=Drivers_Dir
+
+[AeroHID_Device.NT.HW]
+AddReg=AeroHID_AddReg
+
+[Drivers_Dir]
+AeroHID.sys
+
+[AeroHID_AddReg]
+HKR,,"UpperFilters",0x00010000,"mshidkmdf"
+
+;-------------- Service installation
+[AeroHID_Device.NT.Services]
+AddService = AeroHID,%SPSVCINST_ASSOCSERVICE%, AeroHID_Service_Inst
+
+[AeroHID_Service_Inst]
+DisplayName    = %AeroHID.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %12%\AeroHID.sys
+LoadOrderGroup = Base
+
+[AeroHID_Device.NT.Wdf]
+KmdfService = AeroHID, AeroHID_wdfsect
+
+[AeroHID_wdfsect]
+KmdfLibraryVersion = $KMDFVERSION$
+
+[AeroHID_Device.NT.CoInstallers]
+AddReg    = CoInstaller_AddReg
+CopyFiles = CoInstaller_CopyFiles
+
+[CoInstaller_CopyFiles]
+WdfCoInstaller01009.dll
+
+[CoInstaller_AddReg]
+HKR,,CoInstallers32,0x00010000,"WdfCoInstaller01009.dll,WdfCoInstaller"
+
+[Strings]
+SPSVCINST_ASSOCSERVICE = 0x00000002
+ProviderName           = "AeroIO Project"
+ManufacturerName       = "AeroIO Project"
+DiskName               = "AeroHID Driver Installation Disk"
+AeroHID.CypressDesc    = "AeroHID Cypress Touchpad"
+AeroHID.GenericDesc    = "AeroHID Generic I2C Touchpad"
+AeroHID.SVCDESC        = "AeroHID Touchpad Service"
